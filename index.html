@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Coinflip Game</title>
+  <link rel="stylesheet" href="styles/coinflip.css">
+</head>
+
+<body>
+  <div class="container">
+    <p class="title">🪙 Coinflip Game</p>
+    <img id="coin" class="coin" src="images/coin-head.png" alt="coin">
+
+    <div class="buttons">
+      <button onclick="playGame('heads')">Heads</button>
+      <button onclick="playGame('tails')">Tails</button>
+    </div>
+
+    <p class="choice js-options"></p>
+    <p class="result js-result"></p>
+    <p class="score js-score"></p>
+
+    <button class="reset-btn" onclick="resetGame()">Reset Score</button>
+  </div>
+
+  <script src="script/coinflip.js"></script>
+</body>
+
+</html>
